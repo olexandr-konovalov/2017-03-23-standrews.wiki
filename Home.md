@@ -44,7 +44,6 @@ Welcome to the 2017-03-23-standrews wiki!
 - Interruption from the noise from the other room
 - not much space
 - a bit tight on space (sometimes could not see everything on the screen because of the overcrowded room, could do with bigger room)
-
 - N.A.
 - n/a
 - I think it is all excellent thank you. No complaints.
