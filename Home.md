@@ -29,7 +29,7 @@ Welcome to the 2017-03-23-standrews wiki!
   - Thank you
   
 ## Didn't like:
-- Resources to learn further
+- Resources to learn further (_apparently, this meant that they were missing_)
 - if statements, i.e. working in condition not known (i.e. we know how files are spelt)
 - too long on basic CLI - but I suppose that's good for other people, so just me
 - Basic stuff (but I did get my email done!)
