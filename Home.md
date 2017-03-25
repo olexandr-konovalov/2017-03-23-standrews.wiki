@@ -103,3 +103,45 @@ Welcome to the 2017-03-23-standrews wiki!
 - too focused on how to program generally instead of focusing more on Python itself as a language
 - we did not talk about dictionaries
 
+# Feedback from the Git lesson
+
+## Like:
+- very good introduction; 'Live' exercises really helpful
+- coverage of Git from scratch
+- good initial intro; the devil will be in the details, but that's where Google comes in
+- this was my first encounter with Git, looks very useful for codes written in collaboration
+- getting Git working on my machine, so I have no excuse now; practicing real life conflicts
+- merging is very useful!
+- Git repositories
+- speed is fast but tutors are great to make up for that!
+- good, well paced introduction
+- good amount of help received from helpers
+- useful and classified material
+- good: useful intro to version control
+- can't really think of anything negative
+- well geared towards typical academic life 
+- I just need to be brave & start using it! 
+- really enjoyed the course; followed 90% (I'm not the quickest typer)
+- was really good. Good to cover some GUI <unclear> too
+- nice intro into very basics of git commands and functionality
+- I liked the multitude of examples as well as specific examples where things go wrong as fixing problems is often the most helpful!
+
+## Didn't like:
+- little time for waiting with merge conflicts
+- sometimes the lesson was a bit quickish + since the previous commands disappear I couldn't always catch up
+- last part was a bit too fast - it's difficult to follow more complex examples very fast
+- the last part of the git was a bit too fast for me
+- it was a bit fast
+- I think this version control worksop would benefit from being a full-day workshop as we only got to see the very basics and not enough hands-on exercises
+- [would be nice to] work with a short LaTeX example?
+- I'm still unsure I see myself using this. It's so much more complicated than Dropbox and ShareLaTeX!
+- Room quite loud, sometimes hard to follow
+- we really need a room with a screen ABOVE people's heads...
+- maybe everyone joined a github repository in advance - could all work from one folder? (not sure if this is actually good)
+- some issues with git kept on coming up: something about 'upstream'.; Maybe common errors could be <unclear> to explain what to expect
+
+# Feedback from the Python lesson (part 2)
+
+## Like:
+
+## Didn't like:
