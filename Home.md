@@ -143,5 +143,36 @@ Welcome to the 2017-03-23-standrews wiki!
 # Feedback from the Python lesson (part 2)
 
 ## Like:
+- Python part was very useful
+- Very helpful refresher. Probably good balance between intro and advanced topics.
+- many useful examples written from scratch
+- showing the compact ways to write functions, choices, etc.
+- nice introduction to functional programming in python and module creation
+- Defensive programming - useful! And list comprehension is cool.
+- XKCD plotting very cool
+- error renewing - very helpful
+- helpers very helpful :)
+- help given by <unclear> when stuck was great
+- Useful code and started collaboration!
+- I thought it was really very good, informative, and hosts were very knowledgeable
+- It was really helpful to have the "notes" written on the etherpad during the lectures! 
+- Helpers were very helpful, and useful be able to fix problems in real time; also useful to be able to use lunch/breaks to ask different questions
+- Good explanation of <unclear> as well as the different types of errors that may happen + how to deal with them. Thank you
 
 ## Didn't like:
+- table layout [suggested to rearrange tables in the U-shape]
+- I wouldn't really change anything
+- it was all very good, thank you
+- I would like to have more graphical options shown
+- Could have used more on programming proper -> but I note the time restriction + agree this may be better suited to another course
+- Examples of try and catch of exceptions would have been useful
+- some more complex examples were a bit too fast
+- some way to see further back along coding line
+- could give more time <unclear> for people to type in the coding
+- The Python lectures went too fast for me. It was hard to keep pace with typing all the code, and also understand the meaning of these at the same time
+- having to type code a same speed as demonstrator (usually is fast) is *hard* while mentally processing what you're doing
+- presentation style maybe could be better. Seemed like you either could see code or slides, not both. Other way to present?
+- perhaps too focused on the Jupyter notebook. These use interfaces come and go. At least show how to convert notebook into script.
+- it would have been great to combine all the lessons in an extra day/half day: work in groups, write a bit of code & hold it together with git + github
+- I would be liked more on module creation and management in Python and showing scripts from terminal instead of Jupyter
+- some of the section was a bit brief. I think that more complex + in-depth examples may be more useful than many shorter or smalle examples
